@@ -1,0 +1,15 @@
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\15_Polimorfismo\15_Polimorfismo\bin\Debug\net9.0\15_Polimorfismo.exe
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\15_Polimorfismo\15_Polimorfismo\bin\Debug\net9.0\15_Polimorfismo.deps.json
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\15_Polimorfismo\15_Polimorfismo\bin\Debug\net9.0\15_Polimorfismo.runtimeconfig.json
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\15_Polimorfismo\15_Polimorfismo\bin\Debug\net9.0\15_Polimorfismo.dll
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\15_Polimorfismo\15_Polimorfismo\bin\Debug\net9.0\15_Polimorfismo.pdb
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\15_Polimorfismo\15_Polimorfismo\obj\Debug\net9.0\15_Polimorfismo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\15_Polimorfismo\15_Polimorfismo\obj\Debug\net9.0\15_Polimorfismo.AssemblyInfoInputs.cache
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\15_Polimorfismo\15_Polimorfismo\obj\Debug\net9.0\15_Polimorfismo.AssemblyInfo.cs
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\15_Polimorfismo\15_Polimorfismo\obj\Debug\net9.0\15_Polimorfismo.csproj.CoreCompileInputs.cache
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\15_Polimorfismo\15_Polimorfismo\obj\Debug\net9.0\15_Polimorfismo.sourcelink.json
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\15_Polimorfismo\15_Polimorfismo\obj\Debug\net9.0\15_Polimorfismo.dll
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\15_Polimorfismo\15_Polimorfismo\obj\Debug\net9.0\refint\15_Polimorfismo.dll
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\15_Polimorfismo\15_Polimorfismo\obj\Debug\net9.0\15_Polimorfismo.pdb
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\15_Polimorfismo\15_Polimorfismo\obj\Debug\net9.0\15_Polimorfismo.genruntimeconfig.cache
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\15_Polimorfismo\15_Polimorfismo\obj\Debug\net9.0\ref\15_Polimorfismo.dll

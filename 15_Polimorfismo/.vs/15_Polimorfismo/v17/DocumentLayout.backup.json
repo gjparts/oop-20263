@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\15_Polimorfismo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2449592A-628A-4BA1-9334-84DAFB020C57}|15_Polimorfismo\\15_Polimorfismo.csproj|c:\\programas unah\\2026-3\\programacion orientada a objetos\\15_polimorfismo\\15_polimorfismo\\video.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2449592A-628A-4BA1-9334-84DAFB020C57}|15_Polimorfismo\\15_Polimorfismo.csproj|solutionrelative:15_polimorfismo\\video.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2449592A-628A-4BA1-9334-84DAFB020C57}|15_Polimorfismo\\15_Polimorfismo.csproj|c:\\programas unah\\2026-3\\programacion orientada a objetos\\15_polimorfismo\\15_polimorfismo\\audio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2449592A-628A-4BA1-9334-84DAFB020C57}|15_Polimorfismo\\15_Polimorfismo.csproj|solutionrelative:15_polimorfismo\\audio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2449592A-628A-4BA1-9334-84DAFB020C57}|15_Polimorfismo\\15_Polimorfismo.csproj|c:\\programas unah\\2026-3\\programacion orientada a objetos\\15_polimorfismo\\15_polimorfismo\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2449592A-628A-4BA1-9334-84DAFB020C57}|15_Polimorfismo\\15_Polimorfismo.csproj|solutionrelative:15_polimorfismo\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2449592A-628A-4BA1-9334-84DAFB020C57}|15_Polimorfismo\\15_Polimorfismo.csproj|c:\\programas unah\\2026-3\\programacion orientada a objetos\\15_polimorfismo\\15_polimorfismo\\media.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2449592A-628A-4BA1-9334-84DAFB020C57}|15_Polimorfismo\\15_Polimorfismo.csproj|solutionrelative:15_polimorfismo\\media.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2449592A-628A-4BA1-9334-84DAFB020C57}|15_Polimorfismo\\15_Polimorfismo.csproj|c:\\programas unah\\2026-3\\programacion orientada a objetos\\15_polimorfismo\\15_polimorfismo\\file.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2449592A-628A-4BA1-9334-84DAFB020C57}|15_Polimorfismo\\15_Polimorfismo.csproj|solutionrelative:15_polimorfismo\\file.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Video.cs",
+              "DocumentMoniker": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\15_Polimorfismo\\15_Polimorfismo\\Video.cs",
+              "RelativeDocumentMoniker": "15_Polimorfismo\\Video.cs",
+              "ToolTip": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\15_Polimorfismo\\15_Polimorfismo\\Video.cs",
+              "RelativeToolTip": "15_Polimorfismo\\Video.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAAC0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T15:36:30.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Audio.cs",
+              "DocumentMoniker": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\15_Polimorfismo\\15_Polimorfismo\\Audio.cs",
+              "RelativeDocumentMoniker": "15_Polimorfismo\\Audio.cs",
+              "ToolTip": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\15_Polimorfismo\\15_Polimorfismo\\Audio.cs",
+              "RelativeToolTip": "15_Polimorfismo\\Audio.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAIwCIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T15:32:46.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Document.cs",
+              "DocumentMoniker": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\15_Polimorfismo\\15_Polimorfismo\\Document.cs",
+              "RelativeDocumentMoniker": "15_Polimorfismo\\Document.cs",
+              "ToolTip": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\15_Polimorfismo\\15_Polimorfismo\\Document.cs",
+              "RelativeToolTip": "15_Polimorfismo\\Document.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwB8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T15:29:37.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Media.cs",
+              "DocumentMoniker": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\15_Polimorfismo\\15_Polimorfismo\\Media.cs",
+              "RelativeDocumentMoniker": "15_Polimorfismo\\Media.cs",
+              "ToolTip": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\15_Polimorfismo\\15_Polimorfismo\\Media.cs",
+              "RelativeToolTip": "15_Polimorfismo\\Media.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wBoAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T15:25:42.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "File.cs",
+              "DocumentMoniker": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\15_Polimorfismo\\15_Polimorfismo\\File.cs",
+              "RelativeDocumentMoniker": "15_Polimorfismo\\File.cs",
+              "ToolTip": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\15_Polimorfismo\\15_Polimorfismo\\File.cs",
+              "RelativeToolTip": "15_Polimorfismo\\File.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwB0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T15:24:54.832Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
