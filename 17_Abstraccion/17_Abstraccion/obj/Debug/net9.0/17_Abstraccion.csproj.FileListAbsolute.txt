@@ -1,0 +1,15 @@
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\17_Abstraccion\17_Abstraccion\bin\Debug\net9.0\17_Abstraccion.exe
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\17_Abstraccion\17_Abstraccion\bin\Debug\net9.0\17_Abstraccion.deps.json
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\17_Abstraccion\17_Abstraccion\bin\Debug\net9.0\17_Abstraccion.runtimeconfig.json
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\17_Abstraccion\17_Abstraccion\bin\Debug\net9.0\17_Abstraccion.dll
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\17_Abstraccion\17_Abstraccion\bin\Debug\net9.0\17_Abstraccion.pdb
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\17_Abstraccion\17_Abstraccion\obj\Debug\net9.0\17_Abstraccion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\17_Abstraccion\17_Abstraccion\obj\Debug\net9.0\17_Abstraccion.AssemblyInfoInputs.cache
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\17_Abstraccion\17_Abstraccion\obj\Debug\net9.0\17_Abstraccion.AssemblyInfo.cs
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\17_Abstraccion\17_Abstraccion\obj\Debug\net9.0\17_Abstraccion.csproj.CoreCompileInputs.cache
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\17_Abstraccion\17_Abstraccion\obj\Debug\net9.0\17_Abstraccion.sourcelink.json
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\17_Abstraccion\17_Abstraccion\obj\Debug\net9.0\17_Abstraccion.dll
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\17_Abstraccion\17_Abstraccion\obj\Debug\net9.0\refint\17_Abstraccion.dll
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\17_Abstraccion\17_Abstraccion\obj\Debug\net9.0\17_Abstraccion.pdb
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\17_Abstraccion\17_Abstraccion\obj\Debug\net9.0\17_Abstraccion.genruntimeconfig.cache
+C:\Programas UNAH\2026-3\Programacion Orientada a Objetos\17_Abstraccion\17_Abstraccion\obj\Debug\net9.0\ref\17_Abstraccion.dll

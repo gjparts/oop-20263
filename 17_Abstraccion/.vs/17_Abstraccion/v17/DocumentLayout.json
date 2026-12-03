@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\17_Abstraccion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BB01D428-0B9D-4F19-BD09-58530CB43138}|17_Abstraccion\\17_Abstraccion.csproj|c:\\programas unah\\2026-3\\programacion orientada a objetos\\17_abstraccion\\17_abstraccion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB01D428-0B9D-4F19-BD09-58530CB43138}|17_Abstraccion\\17_Abstraccion.csproj|solutionrelative:17_abstraccion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB01D428-0B9D-4F19-BD09-58530CB43138}|17_Abstraccion\\17_Abstraccion.csproj|c:\\programas unah\\2026-3\\programacion orientada a objetos\\17_abstraccion\\17_abstraccion\\trianguloequilatero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB01D428-0B9D-4F19-BD09-58530CB43138}|17_Abstraccion\\17_Abstraccion.csproj|solutionrelative:17_abstraccion\\trianguloequilatero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB01D428-0B9D-4F19-BD09-58530CB43138}|17_Abstraccion\\17_Abstraccion.csproj|c:\\programas unah\\2026-3\\programacion orientada a objetos\\17_abstraccion\\17_abstraccion\\circulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB01D428-0B9D-4F19-BD09-58530CB43138}|17_Abstraccion\\17_Abstraccion.csproj|solutionrelative:17_abstraccion\\circulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB01D428-0B9D-4F19-BD09-58530CB43138}|17_Abstraccion\\17_Abstraccion.csproj|c:\\programas unah\\2026-3\\programacion orientada a objetos\\17_abstraccion\\17_abstraccion\\rectangulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB01D428-0B9D-4F19-BD09-58530CB43138}|17_Abstraccion\\17_Abstraccion.csproj|solutionrelative:17_abstraccion\\rectangulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB01D428-0B9D-4F19-BD09-58530CB43138}|17_Abstraccion\\17_Abstraccion.csproj|c:\\programas unah\\2026-3\\programacion orientada a objetos\\17_abstraccion\\17_abstraccion\\figura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB01D428-0B9D-4F19-BD09-58530CB43138}|17_Abstraccion\\17_Abstraccion.csproj|solutionrelative:17_abstraccion\\figura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrianguloEquilatero.cs",
+              "DocumentMoniker": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\17_Abstraccion\\17_Abstraccion\\TrianguloEquilatero.cs",
+              "RelativeDocumentMoniker": "17_Abstraccion\\TrianguloEquilatero.cs",
+              "ToolTip": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\17_Abstraccion\\17_Abstraccion\\TrianguloEquilatero.cs",
+              "RelativeToolTip": "17_Abstraccion\\TrianguloEquilatero.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvxEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T15:27:55.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Circulo.cs",
+              "DocumentMoniker": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\17_Abstraccion\\17_Abstraccion\\Circulo.cs",
+              "RelativeDocumentMoniker": "17_Abstraccion\\Circulo.cs",
+              "ToolTip": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\17_Abstraccion\\17_Abstraccion\\Circulo.cs",
+              "RelativeToolTip": "17_Abstraccion\\Circulo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T15:22:13.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Rectangulo.cs",
+              "DocumentMoniker": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\17_Abstraccion\\17_Abstraccion\\Rectangulo.cs",
+              "RelativeDocumentMoniker": "17_Abstraccion\\Rectangulo.cs",
+              "ToolTip": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\17_Abstraccion\\17_Abstraccion\\Rectangulo.cs",
+              "RelativeToolTip": "17_Abstraccion\\Rectangulo.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAArwBwAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T15:16:35.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Figura.cs",
+              "DocumentMoniker": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\17_Abstraccion\\17_Abstraccion\\Figura.cs",
+              "RelativeDocumentMoniker": "17_Abstraccion\\Figura.cs",
+              "ToolTip": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\17_Abstraccion\\17_Abstraccion\\Figura.cs",
+              "RelativeToolTip": "17_Abstraccion\\Figura.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T15:10:30.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\17_Abstraccion\\17_Abstraccion\\Program.cs",
+              "RelativeDocumentMoniker": "17_Abstraccion\\Program.cs",
+              "ToolTip": "C:\\Programas UNAH\\2026-3\\Programacion Orientada a Objetos\\17_Abstraccion\\17_Abstraccion\\Program.cs",
+              "RelativeToolTip": "17_Abstraccion\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T15:09:54.803Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
