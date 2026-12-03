@@ -1,0 +1,15 @@
+C:\Programas UNAH\2026-3\Programacion Estructurada\16_Abstraccion\16_Abstraccion\bin\Debug\net9.0\16_Abstraccion.exe
+C:\Programas UNAH\2026-3\Programacion Estructurada\16_Abstraccion\16_Abstraccion\bin\Debug\net9.0\16_Abstraccion.deps.json
+C:\Programas UNAH\2026-3\Programacion Estructurada\16_Abstraccion\16_Abstraccion\bin\Debug\net9.0\16_Abstraccion.runtimeconfig.json
+C:\Programas UNAH\2026-3\Programacion Estructurada\16_Abstraccion\16_Abstraccion\bin\Debug\net9.0\16_Abstraccion.dll
+C:\Programas UNAH\2026-3\Programacion Estructurada\16_Abstraccion\16_Abstraccion\bin\Debug\net9.0\16_Abstraccion.pdb
+C:\Programas UNAH\2026-3\Programacion Estructurada\16_Abstraccion\16_Abstraccion\obj\Debug\net9.0\16_Abstraccion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programas UNAH\2026-3\Programacion Estructurada\16_Abstraccion\16_Abstraccion\obj\Debug\net9.0\16_Abstraccion.AssemblyInfoInputs.cache
+C:\Programas UNAH\2026-3\Programacion Estructurada\16_Abstraccion\16_Abstraccion\obj\Debug\net9.0\16_Abstraccion.AssemblyInfo.cs
+C:\Programas UNAH\2026-3\Programacion Estructurada\16_Abstraccion\16_Abstraccion\obj\Debug\net9.0\16_Abstraccion.csproj.CoreCompileInputs.cache
+C:\Programas UNAH\2026-3\Programacion Estructurada\16_Abstraccion\16_Abstraccion\obj\Debug\net9.0\16_Abstraccion.sourcelink.json
+C:\Programas UNAH\2026-3\Programacion Estructurada\16_Abstraccion\16_Abstraccion\obj\Debug\net9.0\16_Abstraccion.dll
+C:\Programas UNAH\2026-3\Programacion Estructurada\16_Abstraccion\16_Abstraccion\obj\Debug\net9.0\refint\16_Abstraccion.dll
+C:\Programas UNAH\2026-3\Programacion Estructurada\16_Abstraccion\16_Abstraccion\obj\Debug\net9.0\16_Abstraccion.pdb
+C:\Programas UNAH\2026-3\Programacion Estructurada\16_Abstraccion\16_Abstraccion\obj\Debug\net9.0\16_Abstraccion.genruntimeconfig.cache
+C:\Programas UNAH\2026-3\Programacion Estructurada\16_Abstraccion\16_Abstraccion\obj\Debug\net9.0\ref\16_Abstraccion.dll

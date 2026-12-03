@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>16_Abstraccion</id>
+    <version>1.0.0</version>
+    <authors>16_Abstraccion</authors>
+    <description>Package Description</description>
+    <repository type="git" commit="bf41ca3182c4fc6e58d5593fe8b57490b7282be2" />
+    <dependencies>
+      <group targetFramework="net9.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Programas UNAH\2026-3\Programacion Estructurada\16_Abstraccion\16_Abstraccion\bin\Debug\net9.0\16_Abstraccion.runtimeconfig.json" target="lib\net9.0\16_Abstraccion.runtimeconfig.json" />
+    <file src="C:\Programas UNAH\2026-3\Programacion Estructurada\16_Abstraccion\16_Abstraccion\bin\Debug\net9.0\16_Abstraccion.dll" target="lib\net9.0\16_Abstraccion.dll" />
+  </files>
+</package>
